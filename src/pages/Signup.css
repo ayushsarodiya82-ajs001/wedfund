@@ -1,0 +1,38 @@
+.signup-page{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff7ed;
+  padding: 30px;
+
+}
+
+.signup-page form{
+  display: flex;
+  flex-direction: column;
+ gap: 15px;
+ width: 350px;
+ margin-top: 20px;
+
+}
+
+.signup-page input{
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+
+}
+
+.signup-page button{
+  padding: 13px;
+  background-color: #800020;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
